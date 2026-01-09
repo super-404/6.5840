@@ -28,6 +28,24 @@ maybe_quiet() {
     fi
 }
 
+# 信号处理函数：清理所有子进程
+cleanup() {
+    echo ""
+    echo "*** 收到中断信号，正在清理所有进程..."
+    # 终止所有后台进程（兼容 macOS）
+    pids=$(jobs -p)
+    if [ -n "$pids" ]; then
+        echo "$pids" | xargs kill 2>/dev/null
+    fi
+    # 等待进程退出
+    wait 2>/dev/null
+    echo "*** 清理完成"
+    exit 130
+}
+
+# 捕获 Ctrl+C (SIGINT) 和 SIGTERM 信号
+trap cleanup INT TERM
+
 
 TIMEOUT=timeout
 TIMEOUT2=""

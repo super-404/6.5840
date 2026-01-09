@@ -1,0 +1,250 @@
+*** Cannot find timeout command; proceeding without timeouts.
+*** Starting wc test.
+Coordinator started
+File:  ../pg-being_ernest.txt
+File:  ../pg-dorian_gray.txt
+File:  ../pg-frankenstein.txt
+File:  ../pg-grimm.txt
+File:  ../pg-huckleberry_finn.txt
+File:  ../pg-metamorphosis.txt
+File:  ../pg-sherlock_holmes.txt
+File:  ../pg-tom_sawyer.txt
+初始化完成: 8 个 Map 任务, 10 个 Reduce 任务, Phase = Map
+Worker started, workerId: 31977
+Worker started, workerId: 31980
+Worker started, workerId: 31979
+[Coordinator] 分配 Map 任务: worker 31979, file ../pg-being_ernest.txt (剩余: 7, 已完成: 0/8)
+[Coordinator] 分配 Map 任务: worker 31980, file ../pg-huckleberry_finn.txt (剩余: 6, 已完成: 0/8)
+[Coordinator] 分配 Map 任务: worker 31977, file ../pg-frankenstein.txt (剩余: 5, 已完成: 0/8)
+[Worker 31980] 收到 Map 任务: file=../pg-huckleberry_finn.txt, taskNum=31980
+[Worker 31979] 收到 Map 任务: file=../pg-being_ernest.txt, taskNum=31979
+[Worker 31977] 收到 Map 任务: file=../pg-frankenstein.txt, taskNum=31977
+[Worker 31977] 开始处理 Map 任务: 读取文件 ../pg-frankenstein.txt
+[Worker 31979] 开始处理 Map 任务: 读取文件 ../pg-being_ernest.txt
+[Worker 31980] 开始处理 Map 任务: 读取文件 ../pg-huckleberry_finn.txt
+[Worker 31979] 文件读取完成: ../pg-being_ernest.txt (大小: 138885 字节)
+[Worker 31979] 调用 Map 函数处理文件: ../pg-being_ernest.txt
+[Worker 31977] 文件读取完成: ../pg-frankenstein.txt (大小: 441033 字节)
+[Worker 31977] 调用 Map 函数处理文件: ../pg-frankenstein.txt
+[Worker 31980] 文件读取完成: ../pg-huckleberry_finn.txt (大小: 594262 字节)
+[Worker 31980] 调用 Map 函数处理文件: ../pg-huckleberry_finn.txt
+[Worker 31979] Map 函数返回 24130 个 key-value 对
+[Worker 31979] 开始写入中间文件 (mapTaskNum=31979, nReduce=10)
+[Worker 31977] Map 函数返回 78329 个 key-value 对
+[Worker 31977] 开始写入中间文件 (mapTaskNum=31977, nReduce=10)
+[Worker 31980] Map 函数返回 120780 个 key-value 对
+[Worker 31980] 开始写入中间文件 (mapTaskNum=31980, nReduce=10)
+[Worker 31979] 中间文件写入完成: 共写入 24130 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31979, file ../pg-being_ernest.txt (进度: 1/8)
+[Worker 31979] ✅ Map 任务完成: taskNum=31979, file=../pg-being_ernest.txt, 耗时=5.538043292s (5.54秒)
+[Coordinator] 分配 Map 任务: worker 31979, file ../pg-dorian_gray.txt (剩余: 4, 已完成: 1/8)
+[Worker 31979] 收到 Map 任务: file=../pg-dorian_gray.txt, taskNum=31979
+[Worker 31979] 开始处理 Map 任务: 读取文件 ../pg-dorian_gray.txt
+[Worker 31979] 文件读取完成: ../pg-dorian_gray.txt (大小: 453168 字节)
+[Worker 31979] 调用 Map 函数处理文件: ../pg-dorian_gray.txt
+[Worker 31979] Map 函数返回 83498 个 key-value 对
+[Worker 31979] 开始写入中间文件 (mapTaskNum=31979, nReduce=10)
+[Worker 31977] 中间文件写入完成: 共写入 78329 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31977, file ../pg-frankenstein.txt (进度: 2/8)
+[Worker 31977] ✅ Map 任务完成: taskNum=31977, file=../pg-frankenstein.txt, 耗时=19.254728833s (19.25秒)
+[Coordinator] 分配 Map 任务: worker 31977, file ../pg-tom_sawyer.txt (剩余: 3, 已完成: 2/8)
+[Worker 31977] 收到 Map 任务: file=../pg-tom_sawyer.txt, taskNum=31977
+[Worker 31977] 开始处理 Map 任务: 读取文件 ../pg-tom_sawyer.txt
+[Worker 31977] 文件读取完成: ../pg-tom_sawyer.txt (大小: 412665 字节)
+[Worker 31977] 调用 Map 函数处理文件: ../pg-tom_sawyer.txt
+[Worker 31977] Map 函数返回 77488 个 key-value 对
+[Worker 31977] 开始写入中间文件 (mapTaskNum=31977, nReduce=10)
+[Worker 31979] 中间文件写入完成: 共写入 83498 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31979, file ../pg-dorian_gray.txt (进度: 3/8)
+[Worker 31979] ✅ Map 任务完成: taskNum=31979, file=../pg-dorian_gray.txt, 耗时=18.247702208s (18.25秒)
+[Coordinator] 分配 Map 任务: worker 31979, file ../pg-grimm.txt (剩余: 2, 已完成: 3/8)
+[Worker 31979] 收到 Map 任务: file=../pg-grimm.txt, taskNum=31979
+[Worker 31979] 开始处理 Map 任务: 读取文件 ../pg-grimm.txt
+[Worker 31979] 文件读取完成: ../pg-grimm.txt (大小: 540174 字节)
+[Worker 31979] 调用 Map 函数处理文件: ../pg-grimm.txt
+[Worker 31979] Map 函数返回 105203 个 key-value 对
+[Worker 31979] 开始写入中间文件 (mapTaskNum=31979, nReduce=10)
+[Worker 31980] 中间文件写入完成: 共写入 120780 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31980, file ../pg-huckleberry_finn.txt (进度: 4/8)
+[Worker 31980] ✅ Map 任务完成: taskNum=31980, file=../pg-huckleberry_finn.txt, 耗时=24.360499041s (24.36秒)
+[Coordinator] 分配 Map 任务: worker 31980, file ../pg-metamorphosis.txt (剩余: 1, 已完成: 4/8)
+[Worker 31980] 收到 Map 任务: file=../pg-metamorphosis.txt, taskNum=31980
+[Worker 31980] 开始处理 Map 任务: 读取文件 ../pg-metamorphosis.txt
+[Worker 31980] 文件读取完成: ../pg-metamorphosis.txt (大小: 139054 字节)
+[Worker 31980] 调用 Map 函数处理文件: ../pg-metamorphosis.txt
+[Worker 31980] Map 函数返回 25528 个 key-value 对
+[Worker 31980] 开始写入中间文件 (mapTaskNum=31980, nReduce=10)
+[Worker 31980] 中间文件写入完成: 共写入 25528 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31980, file ../pg-metamorphosis.txt (进度: 5/8)
+[Worker 31980] ✅ Map 任务完成: taskNum=31980, file=../pg-metamorphosis.txt, 耗时=1.0684305s (1.07秒)
+[Coordinator] 分配 Map 任务: worker 31980, file ../pg-sherlock_holmes.txt (剩余: 0, 已完成: 5/8)
+[Worker 31980] 收到 Map 任务: file=../pg-sherlock_holmes.txt, taskNum=31980
+[Worker 31980] 开始处理 Map 任务: 读取文件 ../pg-sherlock_holmes.txt
+[Worker 31980] 文件读取完成: ../pg-sherlock_holmes.txt (大小: 581863 字节)
+[Worker 31980] 调用 Map 函数处理文件: ../pg-sherlock_holmes.txt
+[Worker 31980] Map 函数返回 108992 个 key-value 对
+[Worker 31980] 开始写入中间文件 (mapTaskNum=31980, nReduce=10)
+[Worker 31977] 中间文件写入完成: 共写入 77488 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31977, file ../pg-tom_sawyer.txt (进度: 6/8)
+[Worker 31977] ✅ Map 任务完成: taskNum=31977, file=../pg-tom_sawyer.txt, 耗时=6.795912125s (6.80秒)
+[Worker 31977] 等待新任务... (第 1 次等待)
+[Worker 31977] 等待新任务... (第 2 次等待)
+[Worker 31977] 等待新任务... (第 3 次等待)
+[Worker 31977] 等待新任务... (第 4 次等待)
+[Worker 31977] 连续等待超过 3 次，自动退出
+[Worker 31979] 中间文件写入完成: 共写入 105203 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31979, file ../pg-grimm.txt (进度: 7/8)
+[Worker 31979] ✅ Map 任务完成: taskNum=31979, file=../pg-grimm.txt, 耗时=3.775939917s (3.78秒)
+[Worker 31979] 等待新任务... (第 1 次等待)
+[Worker 31979] 等待新任务... (第 2 次等待)
+[Worker 31979] 等待新任务... (第 3 次等待)
+[Worker 31979] 等待新任务... (第 4 次等待)
+[Worker 31979] 连续等待超过 3 次，自动退出
+[Worker 31980] 中间文件写入完成: 共写入 108992 个 key-value 对，分布到 10 个 reduce task
+[Coordinator] Map 任务完成: worker 31980, file ../pg-sherlock_holmes.txt (进度: 8/8)
+[Coordinator] ✅ 所有 Map 任务完成 (8/8)，切换到 Reduce 阶段
+[Worker 31980] ✅ Map 任务完成: taskNum=31980, file=../pg-sherlock_holmes.txt, 耗时=2.952887083s (2.95秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 8 (剩余: 9, 已完成: 0/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=8
+[Worker 31980] 开始处理 Reduce 任务 8: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-8 (19035 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-8 (27692 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-8 (32406 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 79133 个 key-value 对
+[Worker 31980] 对 79133 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 8
+[Worker 31980] 开始写入输出文件: mr-out-8
+[Worker 31980] 输出文件写入完成: mr-out-8 (共 2251 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 8 (进度: 1/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=8, 耗时=62.075208ms (0.06秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 9 (剩余: 8, 已完成: 1/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=9
+[Worker 31980] 开始处理 Reduce 任务 9: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-9 (14226 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-9 (20742 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-9 (24875 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 59843 个 key-value 对
+[Worker 31980] 对 59843 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 9
+[Worker 31980] 开始写入输出文件: mr-out-9
+[Worker 31980] 输出文件写入完成: mr-out-9 (共 2217 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 9 (进度: 2/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=9, 耗时=45.157791ms (0.05秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 1 (剩余: 7, 已完成: 2/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=1
+[Worker 31980] 开始处理 Reduce 任务 1: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-1 (10471 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-1 (14438 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-1 (16217 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 41126 个 key-value 对
+[Worker 31980] 对 41126 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 1
+[Worker 31980] 开始写入输出文件: mr-out-1
+[Worker 31980] 输出文件写入完成: mr-out-1 (共 2177 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 1 (进度: 3/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=1, 耗时=33.380708ms (0.03秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 6 (剩余: 6, 已完成: 3/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=6
+[Worker 31980] 开始处理 Reduce 任务 6: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-6 (28022 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-6 (34174 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-6 (43547 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 105743 个 key-value 对
+[Worker 31980] 对 105743 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 6
+[Worker 31980] 开始写入输出文件: mr-out-6
+[Worker 31980] 输出文件写入完成: mr-out-6 (共 2248 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 6 (进度: 4/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=6, 耗时=72.217458ms (0.07秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 7 (剩余: 5, 已完成: 4/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=7
+[Worker 31980] 开始处理 Reduce 任务 7: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-7 (14107 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-7 (19553 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-7 (23905 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 57565 个 key-value 对
+[Worker 31980] 对 57565 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 7
+[Worker 31980] 开始写入输出文件: mr-out-7
+[Worker 31980] 输出文件写入完成: mr-out-7 (共 2194 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 7 (进度: 5/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=7, 耗时=47.453125ms (0.05秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 0 (剩余: 4, 已完成: 5/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=0
+[Worker 31980] 开始处理 Reduce 任务 0: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-0 (10865 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-0 (14326 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-0 (18345 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 43536 个 key-value 对
+[Worker 31980] 对 43536 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 0
+[Worker 31980] 开始写入输出文件: mr-out-0
+[Worker 31980] 输出文件写入完成: mr-out-0 (共 2190 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 0 (进度: 6/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=0, 耗时=37.69375ms (0.04秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 3 (剩余: 3, 已完成: 6/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=3
+[Worker 31980] 开始处理 Reduce 任务 3: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-3 (10623 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-3 (14230 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-3 (17126 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 41979 个 key-value 对
+[Worker 31980] 对 41979 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 3
+[Worker 31980] 开始写入输出文件: mr-out-3
+[Worker 31980] 输出文件写入完成: mr-out-3 (共 2215 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 3 (进度: 7/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=3, 耗时=36.145959ms (0.04秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 2 (剩余: 2, 已完成: 7/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=2
+[Worker 31980] 开始处理 Reduce 任务 2: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-2 (23066 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-2 (33327 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-2 (38588 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 94981 个 key-value 对
+[Worker 31980] 对 94981 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 2
+[Worker 31980] 开始写入输出文件: mr-out-2
+[Worker 31980] 输出文件写入完成: mr-out-2 (共 2173 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 2 (进度: 8/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=2, 耗时=64.981667ms (0.06秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 4 (剩余: 1, 已完成: 8/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=4
+[Worker 31980] 开始处理 Reduce 任务 4: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-4 (14989 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-4 (21156 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-4 (24389 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 60534 个 key-value 对
+[Worker 31980] 对 60534 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 4
+[Worker 31980] 开始写入输出文件: mr-out-4
+[Worker 31980] 输出文件写入完成: mr-out-4 (共 2233 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 4 (进度: 9/10)
+[Worker 31980] ✅ Reduce 任务完成: taskNum=4, 耗时=48.68475ms (0.05秒)
+[Coordinator] 分配 Reduce 任务: worker 31980, task 5 (剩余: 0, 已完成: 9/10)
+[Worker 31980] 收到 Reduce 任务: taskNum=5
+[Worker 31980] 开始处理 Reduce 任务 5: 读取中间文件
+[Worker 31980] 读取中间文件: mr-31977-5 (10413 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31979-5 (13193 个 key-value 对)
+[Worker 31980] 读取中间文件: mr-31980-5 (15902 个 key-value 对)
+[Worker 31980] 中间文件读取完成: 共读取 3 个文件, 39508 个 key-value 对
+[Worker 31980] 对 39508 个 key-value 对进行排序...
+[Worker 31980] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 31980, task 5
+[Worker 31980] 开始写入输出文件: mr-out-5
+[Worker 31980] 输出文件写入完成: mr-out-5 (共 2209 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 31980, task 5 (进度: 10/10)
+[Coordinator] ✅ 所有 Reduce 任务完成 (10/10)，工作完成
+[Worker 31980] ✅ Reduce 任务完成: taskNum=5, 耗时=32.367833ms (0.03秒)
+[Worker 31980] 所有任务完成，退出
+--- wc test: PASS
+*** PASSED WC TEST

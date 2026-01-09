@@ -1,0 +1,251 @@
+*** Cannot find timeout command; proceeding without timeouts.
+*** Starting early exit test.
+Coordinator started
+File:  ../pg-being_ernest.txt
+File:  ../pg-dorian_gray.txt
+File:  ../pg-frankenstein.txt
+File:  ../pg-grimm.txt
+File:  ../pg-huckleberry_finn.txt
+File:  ../pg-metamorphosis.txt
+File:  ../pg-sherlock_holmes.txt
+File:  ../pg-tom_sawyer.txt
+初始化完成: 8 个 Map 任务, 10 个 Reduce 任务, Phase = Map
+Worker started, workerId: 40085
+Worker started, workerId: 40087
+Worker started, workerId: 40089
+[Coordinator] 分配 Map 任务: worker 40085, file ../pg-dorian_gray.txt (剩余: 7, 已完成: 0/8)
+[Coordinator] 分配 Map 任务: worker 40087, file ../pg-huckleberry_finn.txt (剩余: 6, 已完成: 0/8)
+[Coordinator] 分配 Map 任务: worker 40089, file ../pg-metamorphosis.txt (剩余: 5, 已完成: 0/8)
+[Worker 40085] 收到 Map 任务: file=../pg-dorian_gray.txt, taskNum=40085
+[Worker 40085] 开始处理 Map 任务: 读取文件 ../pg-dorian_gray.txt
+[Worker 40089] 收到 Map 任务: file=../pg-metamorphosis.txt, taskNum=40089
+[Worker 40089] 开始处理 Map 任务: 读取文件 ../pg-metamorphosis.txt
+[Worker 40087] 收到 Map 任务: file=../pg-huckleberry_finn.txt, taskNum=40087
+[Worker 40087] 开始处理 Map 任务: 读取文件 ../pg-huckleberry_finn.txt
+[Worker 40089] 文件读取完成: ../pg-metamorphosis.txt (大小: 139054 字节)
+[Worker 40089] 调用 Map 函数处理文件: ../pg-metamorphosis.txt
+[Worker 40089] Map 函数返回 1 个 key-value 对
+[Worker 40089] 开始写入中间文件 (mapTaskNum=40089, nReduce=10)
+[Worker 40089] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Coordinator] Map 任务完成: worker 40089, file ../pg-metamorphosis.txt (进度: 1/8)
+[Worker 40085] 文件读取完成: ../pg-dorian_gray.txt (大小: 453168 字节)
+[Worker 40085] 调用 Map 函数处理文件: ../pg-dorian_gray.txt
+[Worker 40089] ✅ Map 任务完成: taskNum=40089, file=../pg-metamorphosis.txt, 耗时=754.834µs (0.00秒)
+[Worker 40085] Map 函数返回 1 个 key-value 对
+[Worker 40085] 开始写入中间文件 (mapTaskNum=40085, nReduce=10)
+[Worker 40087] 文件读取完成: ../pg-huckleberry_finn.txt (大小: 594262 字节)
+[Worker 40087] 调用 Map 函数处理文件: ../pg-huckleberry_finn.txt
+[Worker 40085] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Worker 40087] Map 函数返回 1 个 key-value 对
+[Coordinator] 分配 Map 任务: worker 40089, file ../pg-frankenstein.txt (剩余: 4, 已完成: 1/8)
+[Worker 40087] 开始写入中间文件 (mapTaskNum=40087, nReduce=10)
+[Worker 40089] 收到 Map 任务: file=../pg-frankenstein.txt, taskNum=40089
+[Worker 40089] 开始处理 Map 任务: 读取文件 ../pg-frankenstein.txt
+[Coordinator] Map 任务完成: worker 40085, file ../pg-dorian_gray.txt (进度: 2/8)
+[Worker 40087] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Worker 40085] ✅ Map 任务完成: taskNum=40085, file=../pg-dorian_gray.txt, 耗时=1.186ms (0.00秒)
+[Worker 40089] 文件读取完成: ../pg-frankenstein.txt (大小: 441033 字节)
+[Worker 40089] 调用 Map 函数处理文件: ../pg-frankenstein.txt
+[Coordinator] Map 任务完成: worker 40087, file ../pg-huckleberry_finn.txt (进度: 3/8)
+[Worker 40089] Map 函数返回 1 个 key-value 对
+[Worker 40089] 开始写入中间文件 (mapTaskNum=40089, nReduce=10)
+[Worker 40087] ✅ Map 任务完成: taskNum=40087, file=../pg-huckleberry_finn.txt, 耗时=1.487833ms (0.00秒)
+[Coordinator] 分配 Map 任务: worker 40085, file ../pg-grimm.txt (剩余: 3, 已完成: 3/8)
+[Worker 40089] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Coordinator] 分配 Map 任务: worker 40087, file ../pg-tom_sawyer.txt (剩余: 2, 已完成: 3/8)
+[Worker 40085] 收到 Map 任务: file=../pg-grimm.txt, taskNum=40085
+[Worker 40085] 开始处理 Map 任务: 读取文件 ../pg-grimm.txt
+[Worker 40087] 收到 Map 任务: file=../pg-tom_sawyer.txt, taskNum=40087
+[Worker 40087] 开始处理 Map 任务: 读取文件 ../pg-tom_sawyer.txt
+[Coordinator] Map 任务完成: worker 40089, file ../pg-frankenstein.txt (进度: 4/8)
+[Worker 40089] ✅ Map 任务完成: taskNum=40089, file=../pg-frankenstein.txt, 耗时=992.542µs (0.00秒)
+[Coordinator] 分配 Map 任务: worker 40089, file ../pg-sherlock_holmes.txt (剩余: 1, 已完成: 4/8)
+[Worker 40089] 收到 Map 任务: file=../pg-sherlock_holmes.txt, taskNum=40089
+[Worker 40089] 开始处理 Map 任务: 读取文件 ../pg-sherlock_holmes.txt
+[Worker 40085] 文件读取完成: ../pg-grimm.txt (大小: 540174 字节)
+[Worker 40085] 调用 Map 函数处理文件: ../pg-grimm.txt
+[Worker 40085] Map 函数返回 1 个 key-value 对
+[Worker 40085] 开始写入中间文件 (mapTaskNum=40085, nReduce=10)
+[Worker 40087] 文件读取完成: ../pg-tom_sawyer.txt (大小: 412665 字节)
+[Worker 40087] 调用 Map 函数处理文件: ../pg-tom_sawyer.txt
+[Worker 40085] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Worker 40087] Map 函数返回 1 个 key-value 对
+[Worker 40087] 开始写入中间文件 (mapTaskNum=40087, nReduce=10)
+[Worker 40087] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Worker 40089] 文件读取完成: ../pg-sherlock_holmes.txt (大小: 581863 字节)
+[Worker 40089] 调用 Map 函数处理文件: ../pg-sherlock_holmes.txt
+[Coordinator] Map 任务完成: worker 40085, file ../pg-grimm.txt (进度: 5/8)
+[Worker 40085] ✅ Map 任务完成: taskNum=40085, file=../pg-grimm.txt, 耗时=989.292µs (0.00秒)
+[Worker 40089] Map 函数返回 1 个 key-value 对
+[Worker 40089] 开始写入中间文件 (mapTaskNum=40089, nReduce=10)
+[Worker 40089] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Coordinator] Map 任务完成: worker 40087, file ../pg-tom_sawyer.txt (进度: 6/8)
+[Coordinator] 分配 Map 任务: worker 40085, file ../pg-being_ernest.txt (剩余: 0, 已完成: 6/8)
+[Worker 40087] ✅ Map 任务完成: taskNum=40087, file=../pg-tom_sawyer.txt, 耗时=1.16125ms (0.00秒)
+[Worker 40085] 收到 Map 任务: file=../pg-being_ernest.txt, taskNum=40085
+[Worker 40085] 开始处理 Map 任务: 读取文件 ../pg-being_ernest.txt
+[Coordinator] Map 任务完成: worker 40089, file ../pg-sherlock_holmes.txt (进度: 7/8)
+[Worker 40089] ✅ Map 任务完成: taskNum=40089, file=../pg-sherlock_holmes.txt, 耗时=925.625µs (0.00秒)
+[Worker 40085] 文件读取完成: ../pg-being_ernest.txt (大小: 138885 字节)
+[Worker 40085] 调用 Map 函数处理文件: ../pg-being_ernest.txt
+[Worker 40085] Map 函数返回 1 个 key-value 对
+[Worker 40085] 开始写入中间文件 (mapTaskNum=40085, nReduce=10)
+[Worker 40085] 中间文件写入完成: 共写入 1 个 key-value 对，分布到 1 个 reduce task
+[Coordinator] Map 任务完成: worker 40085, file ../pg-being_ernest.txt (进度: 8/8)
+[Coordinator] ✅ 所有 Map 任务完成 (8/8)，切换到 Reduce 阶段
+[Worker 40085] ✅ Map 任务完成: taskNum=40085, file=../pg-being_ernest.txt, 耗时=577.292µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40085, task 1 (剩余: 9, 已完成: 0/10)
+[Worker 40085] 收到 Reduce 任务: taskNum=1
+[Worker 40085] 开始处理 Reduce 任务 1: 读取中间文件
+[Worker 40085] 中间文件读取完成: 共读取 0 个文件, 0 个 key-value 对
+[Worker 40085] 对 0 个 key-value 对进行排序...
+[Worker 40085] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40085, task 1
+[Worker 40085] 开始写入输出文件: mr-out-1
+[Worker 40085] 输出文件写入完成: mr-out-1 (共 0 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40085, task 1 (进度: 1/10)
+[Worker 40085] ✅ Reduce 任务完成: taskNum=1, 耗时=427.916µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40085, task 3 (剩余: 8, 已完成: 1/10)
+[Worker 40085] 收到 Reduce 任务: taskNum=3
+[Worker 40085] 开始处理 Reduce 任务 3: 读取中间文件
+[Worker 40085] 读取中间文件: mr-40085-3 (1 个 key-value 对)
+[Worker 40085] 中间文件读取完成: 共读取 1 个文件, 1 个 key-value 对
+[Worker 40085] 对 1 个 key-value 对进行排序...
+[Worker 40085] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40085, task 3
+[Worker 40085] 开始写入输出文件: mr-out-3
+[Worker 40085] 输出文件写入完成: mr-out-3 (共 1 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40085, task 3 (进度: 2/10)
+[Worker 40085] ✅ Reduce 任务完成: taskNum=3, 耗时=632.458µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40085, task 0 (剩余: 7, 已完成: 2/10)
+[Worker 40085] 收到 Reduce 任务: taskNum=0
+[Worker 40085] 开始处理 Reduce 任务 0: 读取中间文件
+[Worker 40085] 中间文件读取完成: 共读取 0 个文件, 0 个 key-value 对
+[Worker 40085] 对 0 个 key-value 对进行排序...
+[Worker 40085] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40085, task 0
+[Worker 40085] 开始写入输出文件: mr-out-0
+[Worker 40085] 输出文件写入完成: mr-out-0 (共 0 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40085, task 0 (进度: 3/10)
+[Worker 40085] ✅ Reduce 任务完成: taskNum=0, 耗时=646.541µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40085, task 2 (剩余: 6, 已完成: 3/10)
+[Worker 40085] 收到 Reduce 任务: taskNum=2
+[Worker 40085] 开始处理 Reduce 任务 2: 读取中间文件
+[Worker 40085] 读取中间文件: mr-40087-2 (1 个 key-value 对)
+[Worker 40085] 读取中间文件: mr-40089-2 (1 个 key-value 对)
+[Worker 40085] 中间文件读取完成: 共读取 2 个文件, 2 个 key-value 对
+[Worker 40085] 对 2 个 key-value 对进行排序...
+[Worker 40085] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40085, task 2
+[Worker 40085] 开始写入输出文件: mr-out-2
+[Coordinator] 分配 Reduce 任务: worker 40087, task 7 (剩余: 6, 已完成: 3/10)
+[Coordinator] 分配 Reduce 任务: worker 40089, task 4 (剩余: 6, 已完成: 3/10)
+[Worker 40087] 收到 Reduce 任务: taskNum=7
+[Worker 40087] 开始处理 Reduce 任务 7: 读取中间文件
+[Worker 40089] 收到 Reduce 任务: taskNum=4
+[Worker 40089] 开始处理 Reduce 任务 4: 读取中间文件
+[Worker 40089] 中间文件读取完成: 共读取 0 个文件, 0 个 key-value 对
+[Worker 40089] 对 0 个 key-value 对进行排序...
+[Worker 40087] 中间文件读取完成: 共读取 0 个文件, 0 个 key-value 对
+[Worker 40087] 对 0 个 key-value 对进行排序...
+[Worker 40087] 排序完成
+[Worker 40089] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40089, task 4
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40087, task 7
+[Worker 40089] 开始写入输出文件: mr-out-4
+[Worker 40087] 开始写入输出文件: mr-out-7
+[Worker 40089] 输出文件写入完成: mr-out-4 (共 0 个不同的 key)
+[Worker 40087] 输出文件写入完成: mr-out-7 (共 0 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40089, task 4 (进度: 4/10)
+[Coordinator] Reduce 任务完成: worker 40087, task 7 (进度: 5/10)
+[Worker 40089] ✅ Reduce 任务完成: taskNum=4, 耗时=511.625µs (0.00秒)
+[Worker 40087] ✅ Reduce 任务完成: taskNum=7, 耗时=586.5µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40089, task 5 (剩余: 4, 已完成: 5/10)
+[Worker 40089] 收到 Reduce 任务: taskNum=5
+[Worker 40089] 开始处理 Reduce 任务 5: 读取中间文件
+[Coordinator] 分配 Reduce 任务: worker 40087, task 9 (剩余: 4, 已完成: 5/10)
+[Worker 40087] 收到 Reduce 任务: taskNum=9
+[Worker 40087] 开始处理 Reduce 任务 9: 读取中间文件
+[Worker 40089] 读取中间文件: mr-40085-5 (1 个 key-value 对)
+[Worker 40089] 中间文件读取完成: 共读取 1 个文件, 1 个 key-value 对
+[Worker 40089] 对 1 个 key-value 对进行排序...
+[Worker 40089] 排序完成
+[Worker 40087] 读取中间文件: mr-40089-9 (1 个 key-value 对)
+[Worker 40087] 中间文件读取完成: 共读取 1 个文件, 1 个 key-value 对
+[Worker 40087] 对 1 个 key-value 对进行排序...
+[Worker 40087] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40089, task 5
+[Worker 40089] 开始写入输出文件: mr-out-5
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40087, task 9
+[Worker 40087] 开始写入输出文件: mr-out-9
+[Worker 40089] 输出文件写入完成: mr-out-5 (共 1 个不同的 key)
+[Worker 40087] 输出文件写入完成: mr-out-9 (共 1 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40089, task 5 (进度: 6/10)
+[Coordinator] Reduce 任务完成: worker 40087, task 9 (进度: 7/10)
+[Worker 40089] ✅ Reduce 任务完成: taskNum=5, 耗时=505.084µs (0.00秒)
+[Worker 40087] ✅ Reduce 任务完成: taskNum=9, 耗时=490.75µs (0.00秒)
+[Coordinator] 分配 Reduce 任务: worker 40089, task 6 (剩余: 2, 已完成: 7/10)
+[Coordinator] 分配 Reduce 任务: worker 40087, task 8 (剩余: 2, 已完成: 7/10)
+[Worker 40087] 收到 Reduce 任务: taskNum=8
+[Worker 40087] 开始处理 Reduce 任务 8: 读取中间文件
+[Worker 40087] 读取中间文件: mr-40087-8 (1 个 key-value 对)
+[Worker 40087] 中间文件读取完成: 共读取 1 个文件, 1 个 key-value 对
+[Worker 40087] 对 1 个 key-value 对进行排序...
+[Worker 40087] 排序完成
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40087, task 8
+[Worker 40087] 开始写入输出文件: mr-out-8
+[Worker 40087] 输出文件写入完成: mr-out-8 (共 1 个不同的 key)
+[Worker 40089] 收到 Reduce 任务: taskNum=6
+[Worker 40089] 开始处理 Reduce 任务 6: 读取中间文件
+[Coordinator] Reduce 任务完成: worker 40087, task 8 (进度: 8/10)
+[Worker 40087] ✅ Reduce 任务完成: taskNum=8, 耗时=440µs (0.00秒)
+[Worker 40089] 读取中间文件: mr-40085-6 (1 个 key-value 对)
+[Worker 40089] 读取中间文件: mr-40089-6 (1 个 key-value 对)
+[Worker 40089] 中间文件读取完成: 共读取 2 个文件, 2 个 key-value 对
+[Worker 40089] 对 2 个 key-value 对进行排序...
+[Worker 40089] 排序完成
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] ✅ CheckTaskStatus: Reduce 任务有效 - worker 40089, task 6
+[Worker 40089] 开始写入输出文件: mr-out-6
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 8/10)
+[Worker 40085] 输出文件写入完成: mr-out-2 (共 2 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40085, task 2 (进度: 9/10)
+[Worker 40085] ✅ Reduce 任务完成: taskNum=2, 耗时=3.002626042s (3.00秒)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 9/10)
+[Coordinator] Reduce 任务已全部分配完成，等待 worker 完成 (已完成: 9/10)
+[Worker 40089] 输出文件写入完成: mr-out-6 (共 2 个不同的 key)
+[Coordinator] Reduce 任务完成: worker 40089, task 6 (进度: 10/10)
+[Coordinator] ✅ 所有 Reduce 任务完成 (10/10)，工作完成
+[Worker 40089] ✅ Reduce 任务完成: taskNum=6, 耗时=3.001880542s (3.00秒)
+[Worker 40089] 所有任务完成，退出
+[Worker 40085] 所有任务完成，退出
+[Worker 40087] 所有任务完成，退出
+--- early exit test: PASS
+*** PASSED EARLY EXIT TEST
