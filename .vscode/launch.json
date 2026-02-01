@@ -1,0 +1,60 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Worker",
+            "type": "go",
+            "request": "launch",
+            "mode": "debug",
+            "program": "${workspaceFolder}/src/main/mrworker.go",
+            "args": ["${workspaceFolder}/src/mrapps/wc.so"],
+            "cwd": "${workspaceFolder}/src/main",
+            "env": {},
+            "showLog": true
+        },
+        {
+            "name": "Debug Coordinator",
+            "type": "go",
+            "request": "launch",
+            "mode": "debug",
+            "program": "${workspaceFolder}/src/main/mrcoordinator.go",
+            "args": [
+                "${workspaceFolder}/src/main/pg-being_ernest.txt",
+                "${workspaceFolder}/src/main/pg-dorian_gray.txt"
+            ],
+            "cwd": "${workspaceFolder}/src/main",
+            "env": {},
+            "showLog": true
+        },
+        {
+            "name": "Debug Worker (Custom Plugin)",
+            "type": "go",
+            "request": "launch",
+            "mode": "debug",
+            "program": "${workspaceFolder}/src/main/mrworker.go",
+            "args": ["${input:pluginFile}"],
+            "cwd": "${workspaceFolder}/src/main",
+            "env": {},
+            "showLog": true
+        },
+        {
+            "name": "Debug Worker (Executable)",
+            "type": "go",
+            "request": "launch",
+            "mode": "exec",
+            "program": "${workspaceFolder}/src/main/mrworker",
+            "args": ["${workspaceFolder}/src/mrapps/wc.so"],
+            "cwd": "${workspaceFolder}/src/main",
+            "env": {},
+            "showLog": true
+        }
+    ],
+    "inputs": [
+        {
+            "id": "pluginFile",
+            "type": "promptString",
+            "description": "Plugin file path (e.g., ../mrapps/wc.so)"
+        }
+    ]
+}
+
