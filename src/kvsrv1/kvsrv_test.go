@@ -3,11 +3,12 @@ package kvsrv
 import (
 	// "log"
 	"runtime"
+	// "sync"
 	"testing"
 	"time"
 
 	"6.5840/kvsrv1/rpc"
-	"6.5840/kvtest1"
+	kvtest "6.5840/kvtest1"
 )
 
 // Test Put with a single client and a reliable network
@@ -160,3 +161,10 @@ func TestUnreliableNet(t *testing.T) {
 
 	ts.CheckPorcupine()
 }
+
+// func TestLock(t *testing.T) {
+// 	// mu := sync.Mutex{}
+
+// 	// mu.Unlock()
+
+// }
